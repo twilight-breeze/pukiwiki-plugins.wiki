@@ -8,7 +8,7 @@
 
 当時のプラグイン説明ぺージも github の wiki としてサルベージしてみました. コードの理解の参考としてご利用ください.
 
-- [tracker_plus.inc.php](tracker_plus.inc.php/tracker_plus_Readme.md)
+- [tracker_plus.inc.php](tracker_plus.inc.php/tracker_plus_Readme)
 
 - [listbox3.inc.php](listbox3.inc.php/listbox3_Readme.md)
 
