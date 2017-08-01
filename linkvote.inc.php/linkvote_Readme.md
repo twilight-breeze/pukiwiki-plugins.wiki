@@ -48,5 +48,5 @@ vote2.inc.php のヘルプもあわせてご覧ください.
 
 ## 関連ページ
 
-- [更新履歴](linkvote_ChangeLog.md)
-- [利用例_利用数カウンター付きリンク集](linkvote_Example_LinkTableWithCounter.md)
+- [更新履歴](linkvote_ChangeLog)
+- [利用例_利用数カウンター付きリンク集](linkvote_Example_LinkTableWithCounter)
