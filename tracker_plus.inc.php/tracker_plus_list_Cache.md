@@ -1,6 +1,6 @@
 # tracker_plus_list.inc.php での キャッシュ機能について
 
-## キャッシュ機能について [![Edit](http://10.211.55.3/trunk/contents/twilight-breeze/image/plus/paraedit.png)](http://10.211.55.3/trunk/contents/twilight-breeze/index.php?cmd=edit&page=Lab%2Ftracker_plus.inc.php%2F%E3%82%AD%E3%83%A3%E3%83%83%E3%82%B7%E3%83%A5%E6%A9%9F%E8%83%BD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6&id=p12bac63)
+## キャッシュ機能について 
 
 [dev:BugTrack/560](http://pukiwiki.osdn.jp/dev/?BugTrack/560)で話題にもなっているように、tracker_listの表示はbugtrack_listと比べてかなり遅いです。
 
