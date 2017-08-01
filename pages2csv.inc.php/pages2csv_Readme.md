@@ -124,6 +124,6 @@ require_once( EXT_PLUGIN_DIR . "tracker_plus.inc.php");
 
 ## 関連ページ
 
-- [更新履歴](datefield_ChangeLog.md)
-- [文字出力コードの説明](pages2csv_OutputEncoding.md) 
-- [引数抽出設定の説明](pages2csv_SettingToExtractPluginArgument.md)
+- [更新履歴](datefield_ChangeLog)
+- [文字出力コードの説明](pages2csv_OutputEncoding) 
+- [引数抽出設定の説明](pages2csv_SettingToExtractPluginArgument)
