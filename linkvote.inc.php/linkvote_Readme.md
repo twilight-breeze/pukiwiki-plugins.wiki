@@ -22,7 +22,7 @@
 - [ ] ダウンロードしたファイルをlinkvote.inc.php というファイル名に変更し plugin ディレクトリに格納してください。
 - [ ] ファイルのアクセス権限は、参照できるよう適切に変更してください.
 
-### 動作指定フラグ [![Edit](http://10.211.55.3/trunk/contents/twilight-breeze/image/plus/paraedit.png)](http://10.211.55.3/trunk/contents/twilight-breeze/index.php?cmd=edit&page=Lab%2Flinkvote.inc.php&id=x84d02e3)
+### 動作指定フラグ
 
 動作モードを切り替えるフラグがファイルの先頭に定義されています. 必要に応じて値の修正をしてください.
 
