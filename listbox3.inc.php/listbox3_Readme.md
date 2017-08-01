@@ -109,5 +109,5 @@ trackerのfields部分でselect項目として定義したものに対して、 
 
 ## 関連ページ
 
-- [更新履歴](listbox3_ChangeLog.mb)
+- [更新履歴](listbox3_ChangeLog.md)
 

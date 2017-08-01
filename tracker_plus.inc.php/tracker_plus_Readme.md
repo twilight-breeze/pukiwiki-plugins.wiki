@@ -137,11 +137,9 @@ require_once( EXT_PLUGIN_DIR . "datefield.inc.php");
 
 ## 関連ページ
 
-- [サポートする追加形式について](tracker_plus_AdditionalFormat.mb)
-- [フィルタ機能について](tracker_plus_list_Filter.mb)
-- [キャッシュ機能について](tracker_plus_list_Cache.mb)
-- [行数表示機能について](tracker_plus_list_ViewLinenum.mb)
-- [ページング機能について](tracker_plus_list_Paging.mb)
-- [更新履歴](tracker_plus_ChangeLog.mb)
-
-
+- [サポートする追加形式について](tracker_plus_AdditionalFormat.md)
+- [フィルタ機能について](tracker_plus_list_Filter.md)
+- [キャッシュ機能について](tracker_plus_list_Cache.md)
+- [行数表示機能について](tracker_plus_list_ViewLinenum.md)
+- [ページング機能について](tracker_plus_list_Paging.md)
+- [更新履歴](tracker_plus_ChangeLog.md)

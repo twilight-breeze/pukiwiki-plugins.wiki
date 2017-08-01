@@ -86,4 +86,4 @@ pukiwikiのパッケージの標準プラグインである memo.inc.php の拡�
 
 ## 関連ページ
 
-- [更新履歴](memox_ChangeLog.mb)
+- [更新履歴](memox_ChangeLog.md)
