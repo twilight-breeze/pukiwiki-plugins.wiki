@@ -36,7 +36,7 @@ tracker_plus の機能を用いなければデフォルトのtrackerプラグイ
 
 - [ ] ダウンロードしたファイルの後ろの Version表記を削って、それぞれ tracker_plus.inc.php, tracker_plus_list.inc.php というファイル名に変更後、plugin ディレクトリに格納してください.
 - [ ] ファイルのアクセス権限は、参照できるよう適切に変更してください.
-- [ ] 依存プラグインである tracker.inc.php と [datefield.inc.php](../datefield.inc.php/datefield_Readme.md) が参照できるよう、ファイルの先頭付近に定義されている require_once のパスを修正してください.  
+- [ ] 依存プラグインである tracker.inc.php と datefield.inc.php が参照できるよう、ファイルの先頭付近に定義されている require_once のパスを修正してください.  
 
 ```php
 (pukiwiki での設置例)
@@ -65,22 +65,21 @@ require_once( EXT_PLUGIN_DIR . "datefield.inc.php");
 
 - TRACKER_PLUS_LIST_CACHE_DEFAULT
   CacheLevelのデフォルト値を指定します.
-  設定値に対する詳細は、[キャッシュ機能について](tracker_plus_list_Cache.mb) をご覧ください.
+  設定値に対する詳細は、[キャッシュ機能について](tracker_plus_list_Cache) をご覧ください.
 - TRACKER_PLUS_LIST_DYNAMIC_FILTER_DEFAULT
   filter名の頭に接頭辞(**+** または **-**)をつけなくても、フィルタ選択用のリスト表示を指定します.
   有効にする場合には、TRUE , 無効にする場合には FALSE を指定します. 
-  機能についての詳細は [フィルタ機能について](tracker_plus_list_Filter.mb) をご覧ください.
+  機能についての詳細は [フィルタ機能について](tracker_plus_list_Filter) をご覧ください.
 - TRACKER_PLUS_LIST_APPLY_LISTFORM
   動的フィルタのリストラベル拡張を有効にします. 
   有効にする場合には、TRUE , 無効にする場合には FALSE を指定します.
 - TRACKER_PLUS_LIST_PAGING
-  リスト表示時のページング動作を指定します. 設定値に対する詳細は リスト表示機能について[?](http://10.211.55.3/trunk/contents/twilight-breeze/index.php?cmd=edit&page=Lab%2Ftracker_plus.inc.php%2F%E3%83%AA%E3%82%B9%E3%83%88%E8%A1%A8%E7%A4%BA%E6%A9%9F%E8%83%BD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6&refer=Lab%2Ftracker_plus.inc.php) を参照してください.
+  リスト表示時のページング動作を指定します. 設定値に対する詳細は [ページング機能について](tracker_plus_list_Paging) を参照してください.
 - TRACKER_PLUS_LIST_PAGING_MARK_NUMBER_PER_ONCE
   ページング機能時に表示するlinkMarkの最大数を指定します.
 - TRACKER_PLUS_LIST_APPLY_LIMIT_PARSERANGE
   リスト作成時に各ページをパースする範囲を特定の文字列("//////////") の直前までに制限します.
   有効にする場合には、TRUE , 無効にする場合には FALSE を指定します
-
 
 
 ### 書式
@@ -109,17 +108,15 @@ require_once( EXT_PLUGIN_DIR . "datefield.inc.php");
   リストに出力する行数を制限します. tracker_listの設定と同じです.
 
 - フィルタ指定
-  フィルタ条件です. 指定に関する詳細は [フィルタ機能について](tracker_plus_list_Filter.mb)をご覧ください.
+  フィルタ条件です. 指定に関する詳細は [フィルタ機能について](tracker_plus_list_Filter) をご覧ください.
 
 - キャッシュ使用方針
-
-  キャッシュ使用方針を指定します. 指定に関する詳細は [キャッシュ機能について](tracker_plus_list_Cache.mb) をご覧ください.
-
+  キャッシュ使用方針を指定します. 指定に関する詳細は [キャッシュ機能について](tracker_plus_list_Cache) をご覧ください.
 
 
 ## 制限事項/現在わかっている不具合
 
-### 動作環境 [![Edit](http://10.211.55.3/trunk/contents/twilight-breeze/image/plus/paraedit.png)](http://10.211.55.3/trunk/contents/twilight-breeze/index.php?cmd=edit&page=Lab%2Ftracker_plus.inc.php&id=j2c21fa8)
+### 動作環境
 
 環境の条件は以下の通りです。
 
