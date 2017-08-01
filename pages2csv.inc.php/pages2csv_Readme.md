@@ -73,11 +73,11 @@ require_once( EXT_PLUGIN_DIR . "tracker_plus.inc.php");
 
 - 文字出力コード
 
-  CSVに出力する文字コードを指定します. 詳細は [文字出力コードの説明](pages2csv_OutputEncoding.mb) をご覧ください.
+  CSVに出力する文字コードを指定します. 詳細は [文字出力コードの説明](pages2csv_OutputEncoding) をご覧ください.
 
 - 引数抽出設定
 
-  CSVに出力する際、プラグインの引数を取り出します. 詳細は [引数抽出設定の説明](http://10.211.55.3/trunk/contents/twilight-breeze/index.php?Lab%2Fpages2csv.inc.php%2F%E5%BC%95%E6%95%B0%E6%8A%BD%E5%87%BA%E8%A8%AD%E5%AE%9A%E3%81%AE%E8%AA%AC%E6%98%8E) をご覧ください.
+  CSVに出力する際、プラグインの引数を取り出します. 詳細は [引数抽出設定の説明](pages2csv_SettingToExtractPluginArgument) をご覧ください.
 
 ### 設置後の使い方
 
