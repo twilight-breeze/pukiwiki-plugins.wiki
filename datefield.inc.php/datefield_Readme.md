@@ -116,6 +116,6 @@ datefieldをtrackerプラグインで適用する時に、pageでの表示方法
 
 ## 関連ページ
 
-- [更新履歴](datefield_ChangeLog.md)
-- [日付書式の説明](datefield_DateFormat.md) 
-- [カレンダ表示オプションの説明](datefield_CalendarViewOptions.md)
+- [更新履歴](datefield_ChangeLog)
+- [日付書式の説明](datefield_DateFormat) 
+- [カレンダ表示オプションの説明](datefield_CalendarViewOptions)
