@@ -8,12 +8,12 @@
 
 当時のプラグイン説明ぺージも github の wiki としてサルベージしてみました. コードの理解の参考としてご利用ください.
 
-- [tracker_plus.inc.php](tracker_plus.inc.php/tracker_plus_Readme)
-- [listbox3.inc.php](listbox3.inc.php/listbox3_Readme)
-- [datefield.inc.php](datefield.inc.php/datefield_Readme)
-- [memox.inc.php](memox.inc.php/memox_Readme)
-- [linkvote.inc.php](linkvote.inc.php/linkvote_Readme)
-- [pages2csv.inc.php](pages2csv.inc.php/pages2csv_Readme)
-- [tracker_summary_item.inc.php](tracker_summary_item.inc.php/tracker_summary_item_Readme)
+- [tracker_plus.inc.php](tracker_plus_Readme)
+- [listbox3.inc.php](listbox3_Readme)
+- [datefield.inc.php](datefield_Readme)
+- [memox.inc.php](memox_Readme)
+- [linkvote.inc.php](linkvote_Readme)
+- [pages2csv.inc.php](pages2csv_Readme)
+- [tracker_summary_item.inc.php](tracker_summary_item_Readme)
 
 
