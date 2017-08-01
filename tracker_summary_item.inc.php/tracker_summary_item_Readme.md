@@ -70,5 +70,5 @@ trackerプラグインで作成したページの一覧に対して、指定し�
 
 ## 関連ページ
 
-- [更新履歴](tracker_summary_item_ChangeLog.md)
-- [データ型の説明](tracker_summary_item_DataFormat.md)
+- [更新履歴](tracker_summary_item_ChangeLog)
+- [データ型の説明](tracker_summary_item_DataFormat)
